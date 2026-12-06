@@ -8,11 +8,11 @@ title: Wiki
 
 ## 🔥 最新
 
+- [[c/路线/C 01 - 语言学习路线|C 语言学习路线]] — *更新于 12-07*
 - [[weekly/Go GitHub Weekly 2026-12-03|Go GitHub 周报 - 2026-12-03]] — *更新于 12-03*
 - [[weekly/Go GitHub Weekly 2026-11-26|Go GitHub 周报 - 2026-11-26]] — *更新于 11-26*
 - [[ai/AI 智能客服 01 - Go 多渠道客服系统与 SSE 流式对话|AI 智能客服 01 - Go 多渠道客服系统与 SSE 流式对话]] — *更新于 11-21*
 - [[weekly/Go GitHub Weekly 2026-11-19|Go GitHub 周报 - 2026-11-19]] — *更新于 11-19*
-- [[weekly/Go GitHub Weekly 2026-11-12|Go GitHub 周报 - 2026-11-12]] — *更新于 11-12*
 
 ## 编程语言
 
@@ -203,6 +203,7 @@ title: Wiki
 
 - [RSS 订阅](/obsidian-wiki/index.xml)
 - [站点地图](/obsidian-wiki/sitemap.xml)
+
 
 
 
